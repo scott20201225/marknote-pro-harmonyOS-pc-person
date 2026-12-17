@@ -210,7 +210,7 @@ export class SignIn extends React.Component<ISignInProps, ISignInState> {
             label="Personal Access Token / OAuth Callback URL (Optional)"
             value={this.state.tokenInput}
             onValueChanged={this.onTokenInputChanged}
-            placeholder="ghp_... / marknotepro-github-auth://oauth?code=..."
+            placeholder="ghp_... / marknotepro-person-github-auth://oauth?code=..."
           />
         </Row>
         <Row>

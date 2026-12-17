@@ -223,7 +223,7 @@ export default class EntryAbility extends WebAbility {
       return false;
     }
     const isAuthCallback =
-      uri.startsWith('marknotepro-github-auth:') ||
+      uri.startsWith('marknotepro-person-github-auth:') ||
       uri.startsWith('x-github-client:') ||
       uri.startsWith('x-github-desktop-auth:');
     if (!isAuthCallback) {

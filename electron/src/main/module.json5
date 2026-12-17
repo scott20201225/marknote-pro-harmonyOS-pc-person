@@ -11,6 +11,7 @@
     ],
     "deliveryWithInstall": true,
     "installationFree": false,
+    "compressNativeLibs": true,
     "pages": "$profile:main_pages",
     "metadata": [
       {
@@ -60,7 +61,7 @@
             ],
             "uris": [
               {
-                "scheme": "marknotepro-github-auth"
+                "scheme": "marknotepro-person-github-auth"
               },
               {
                 "scheme": "x-github-client"
