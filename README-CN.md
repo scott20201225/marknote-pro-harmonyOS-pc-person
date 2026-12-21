@@ -1,8 +1,13 @@
-# MarkNotePro Person 鸿蒙 PC 版
+# MarkNotePro Person 鸿蒙 PC 版（已归档 · 最终版本 v1.4.5）
+
+> [!IMPORTANT]
+> **项目归档与迁移通知**：**MarkNotePro Person 鸿蒙 PC 版 `v1.4.5` 为最后一个发布版本**，本仓库现已**停止维护并归档**。
+> 后续鸿蒙 PC 个人版全部维护、GeoGebra 数学建模与新特性已统一合并至 **[MarkTextPro Person 鸿蒙 PC 版](https://github.com/scott20201225/marktext-pro-harmonyOS-pc-person)**。
+> 原有工作区笔记均以标准 `.md` 与本地目录保存，安装 **[MarkTextPro Person 鸿蒙 PC 最新版](https://github.com/scott20201225/marktext-pro-harmonyOS-pc-person/releases/latest)** 后直接打开原文件夹即可无缝继续使用。
 
 [English](./README.md) | **简体中文**
 
-**MarkNotePro Person 鸿蒙 PC 版** 是面向纯血鸿蒙 PC / 2in1 设备的 **本地优先 Markdown 笔记与结构化知识工作台**（基于 `openharmony-sig/electron` 构建为 `.hap` 应用），以「工作区 → 分区组 → 分区 → Markdown 文档」结构化笔记管理为核心，并内置多种离线补充工作台能力。
+**MarkNotePro Person 鸿蒙 PC 版** 曾面向纯血鸿蒙 PC / 2in1 设备提供结构化知识工作台体验；现已统一整合至持续维护的 **[MarkTextPro Person 鸿蒙 PC 版](https://github.com/scott20201225/marktext-pro-harmonyOS-pc-person)**，保留全部 Markdown 编辑、GeoGebra 与离线工作台扩展能力。
 
 ## 核心功能
 
