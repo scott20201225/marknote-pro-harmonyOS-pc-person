@@ -1,13 +1,8 @@
-# MarkNotePro Person for HarmonyOS PC (Archived · Final Release v1.4.5)
-
-> [!IMPORTANT]
-> **Project Archived / 归档迁移通知**: **`v1.4.5` is the final release of MarkNotePro Person for HarmonyOS PC**, and this repository is now **archived**.
-> Active HarmonyOS PC development (including GeoGebra &amp; all workbench features) has been unified into **[MarkTextPro Person for HarmonyOS PC](https://github.com/scott20201225/marktext-pro-harmonyOS-pc-person)**.
-> Simply open your existing workspace/notes folder directly in **[MarkTextPro Person for HarmonyOS PC](https://github.com/scott20201225/marktext-pro-harmonyOS-pc-person/releases/latest)**—zero format conversion is needed.
+# MarkNotePro Person for HarmonyOS PC
 
 **English** | [简体中文](./README-CN.md)
 
-**MarkNotePro Person for HarmonyOS PC** was a **local-first Markdown note-taking app &amp; structured knowledge workbench** tailored for HarmonyOS PC / 2in1 devices (built on `openharmony-sig/electron` and packaged as a `.hap` app). Its open-filesystem successor **[MarkTextPro Person for HarmonyOS PC](https://github.com/scott20201225/marktext-pro-harmonyOS-pc-person)** preserves all Markdown, GeoGebra, &amp; workbench capabilities without strict notebook folder constraints.
+**MarkNotePro Person for HarmonyOS PC** is a **local-first Markdown note-taking app &amp; structured knowledge workbench** tailored for HarmonyOS PC / 2in1 devices (built on `openharmony-sig/electron` and packaged as a `.hap` app), centered on Markdown note organization (`Workspace → Section Group → Section → Document`) with complementary offline tools built in.
 
 ## Features
 

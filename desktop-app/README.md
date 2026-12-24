@@ -1,9 +1,6 @@
 <p align="center"><img src="docs/assets/logo-small.png" alt="MarkNotePro Person" width="100" height="100"></p>
 
-<h1 align="center">MarkNotePro Person (Archived · Final Release v1.4.5)</h1>
-
-> [!IMPORTANT]
-> **Project Archived / 归档迁移通知**: **MarkNotePro Person v1.4.5 is the final release**, and development has been unified into **[MarkTextPro Person for HarmonyOS PC](https://github.com/scott20201225/marktext-pro-harmonyOS-pc-person)** ([Desktop MarkTextPro Person](https://github.com/scott20201225/marktext-pro-person)). Simply open your existing folder there with zero conversion.
+<h1 align="center">MarkNotePro Person</h1>
 
 <div align="center">
   <strong>Local-First Markdown Note-Taking App &amp; Structured Knowledge Workbench</strong><br>
@@ -80,7 +77,7 @@ Its sibling **[MarkTextPro Person](https://github.com/scott20201225/marktext-pro
   </tr>
 </table>
 
-| Dimension | MarkNotePro Person (Archived at v1.4.5) | **[MarkTextPro Person](https://github.com/scott20201225/marktext-pro-harmonyOS-pc-person) (Recommended · Active)** |
+| Dimension | MarkNotePro Person (This Repo) | [MarkTextPro Person](https://github.com/scott20201225/marktext-pro-person) (Sibling Project) |
 | --- | --- | --- |
 | **Core Positioning** | **Markdown Note-Taking &amp; Knowledge Workbench** (structured PKM) | **Open-Filesystem Markdown Editor &amp; Workbench** (folders &amp; repos) |
 | **Organization** | Structured Workspace / Section Groups / Sections / Markdown Notes (Tree &amp; List views) | Real disk folder trees plus standalone external Markdown &amp; workbench files |
